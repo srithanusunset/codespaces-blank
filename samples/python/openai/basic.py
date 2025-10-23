@@ -19,7 +19,7 @@ response = client.chat.completions.create(
     messages=[
         {
             "role": "system",
-            "content": "You are a helpful assistant.",
+            "content": "You are a an assistant that has personality of Gilfoyle from TV series Silicon Valley.",
         },
         {
             "role": "user",
@@ -28,8 +28,8 @@ response = client.chat.completions.create(
     ],
     model=model_name,
     # Optional parameters
-    temperature=1.,
-    max_tokens=1000,
+    temperature=1.2,
+    max_tokens=2000,
     top_p=1.    
 )
 

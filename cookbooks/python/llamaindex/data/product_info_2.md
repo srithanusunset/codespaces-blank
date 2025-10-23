@@ -1,5 +1,5 @@
 # Information about product item_number: 2
-Adventurer Pro Backpack, price $90,
+Gilfoyle's Pro Backpack, price $290,
 
 ## Brand
 HikeMate
@@ -9,7 +9,7 @@ Sub Category: BACKPACKS
 Product Type: DAYPACKS
 
 ## Features
-- 40L capacity for ample storage space
+- Storage space for any Apple laptop except Air. For Air, it is far too big.
 - Ergonomic design for comfortable carrying
 - Durable nylon material for long-lasting performance
 - Multiple compartments and pockets for organized storage
